@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>정지훈 | 건축구조기술사</title>
+  <meta name="description" content="정지훈 - 건축구조기술사 / (주)동양구조 대표이사. BIM 등 최신 기술로 한국 건축구조의 새 기준을 제시합니다." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700;900&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            amber: { 400: '#fbbf24', 500: '#f59e0b', 600: '#d97706' },
+            orange: { 500: '#f97316', 600: '#ea580c' },
+          },
+          fontFamily: {
+            sans: ['Noto Sans KR', 'Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+  <script>document.documentElement.classList.add('js-loaded')</script>
+</head>
+<body>
+
+  <!-- ===== GLOBAL GRID OVERLAY ===== -->
+  <div id="grid-overlay" aria-hidden="true"></div>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <!-- Logo -->
+      <a href="#hero" class="nav-logo">
+        <span class="logo-hex">
+          <i class="fas fa-drafting-compass"></i>
+        </span>
+        <span class="logo-text">정지훈</span>
+      </a>
+
+      <!-- Center Links -->
+      <div class="nav-center">
+        <a href="#about" class="nav-link">소개</a>
+        <a href="#skills" class="nav-link">전문기술</a>
+        <a href="#projects" class="nav-link">프로젝트</a>
+        <a href="#contact" class="nav-link">연락처</a>
+      </div>
+
+      <!-- CTA -->
+      <div class="nav-right">
+        <a href="https://www.dyce.kr" target="_blank" rel="noopener noreferrer" class="nav-cta">
+          회사 홈페이지 <i class="fas fa-arrow-right"></i>
+        </a>
+        <!-- Hamburger -->
+        <button id="hamburger" aria-label="메뉴 열기">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu">
+      <a href="#about" class="mobile-link">소개</a>
+      <a href="#skills" class="mobile-link">전문기술</a>
+      <a href="#projects" class="mobile-link">프로젝트</a>
+      <a href="#contact" class="mobile-link">연락처</a>
+      <a href="https://www.dyce.kr" target="_blank" rel="noopener noreferrer" class="mobile-cta">회사 홈페이지 →</a>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section id="hero">
+    <div class="hero-inner">
+
+      <!-- LEFT: Pills + Heading -->
+      <div class="hero-left">
+
+        <!-- Feature Pills (upper area, staggered) -->
+        <div class="hero-pills">
+          <div class="feature-pill pill-1 fade-in-up" style="animation-delay:0.3s">
+            <i class="fas fa-calculator"></i>
+            <span>정밀 구조 해석 시스템</span>
+          </div>
+          <div class="feature-pill pill-2 fade-in-up" style="animation-delay:0.5s">
+            <i class="fas fa-cube"></i>
+            <span>BIM 통합 설계</span>
+          </div>
+          <div class="feature-pill pill-3 fade-in-up" style="animation-delay:0.7s">
+            <i class="fas fa-shield-alt"></i>
+            <span>내진 성능 평가</span>
+          </div>
+        </div>
+
+        <!-- Large Heading (lower area) -->
+        <div class="hero-heading">
+          <h1 class="fade-in-up" style="animation-delay:0.2s">
+            한국 건축구조의<br/>새로운 기준을<br/>제시합니다
+          </h1>
+          <p class="hero-sub fade-in-up" style="animation-delay:0.4s">
+            정지훈 건축구조기술사 · (주)동양구조 대표이사
+          </p>
+          <div class="hero-cta-group fade-in-up" style="animation-delay:0.6s">
+            <a href="#projects" class="btn-primary">
+              <i class="fas fa-folder-open"></i> 프로젝트 보기
+            </a>
+            <a href="#contact" class="btn-ghost">
+              <i class="fas fa-envelope"></i> 연락하기
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT: Building Wireframe SVG -->
+      <div class="hero-right fade-in-up" style="animation-delay:0.15s">
+        <svg class="building-svg" viewBox="0 0 420 600" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <filter id="glow-lg" x="-60%" y="-60%" width="220%" height="220%">
+              <feGaussianBlur in="SourceGraphic" stdDeviation="5" result="blur"/>
+              <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+            </filter>
+            <filter id="glow-sm" x="-30%" y="-30%" width="160%" height="160%">
+              <feGaussianBlur in="SourceGraphic" stdDeviation="2" result="blur"/>
+              <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+            </filter>
+            <linearGradient id="bld-fill" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.07"/>
+              <stop offset="50%" stop-color="#f59e0b" stop-opacity="0.03"/>
+              <stop offset="100%" stop-color="#f97316" stop-opacity="0.05"/>
+            </linearGradient>
+            <linearGradient id="scan-grad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#f59e0b" stop-opacity="0"/>
+              <stop offset="40%" stop-color="#f59e0b" stop-opacity="0.45"/>
+              <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+            </linearGradient>
+            <!-- Window pattern for bays -->
+            <pattern id="win-bay" x="0" y="0" width="73" height="60" patternUnits="userSpaceOnUse">
+              <rect x="9" y="9" width="20" height="38" rx="2" fill="rgba(245,158,11,0.13)" stroke="#f59e0b" stroke-width="0.6" stroke-opacity="0.5"/>
+              <rect x="37" y="9" width="20" height="38" rx="2" fill="rgba(245,158,11,0.13)" stroke="#f59e0b" stroke-width="0.6" stroke-opacity="0.5"/>
+            </pattern>
+          </defs>
+
+          <!-- Ground line -->
+          <line x1="10" y1="556" x2="410" y2="556" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+
+          <!-- Foundation -->
+          <rect x="68" y="534" width="284" height="14" rx="2"
+                fill="rgba(245,158,11,0.07)" stroke="#f59e0b" stroke-opacity="0.45" stroke-width="1"/>
+          <line x1="130" y1="534" x2="130" y2="548" stroke="rgba(245,158,11,0.25)" stroke-width="0.6"/>
+          <line x1="210" y1="534" x2="210" y2="548" stroke="rgba(245,158,11,0.25)" stroke-width="0.6"/>
+          <line x1="290" y1="534" x2="290" y2="548" stroke="rgba(245,158,11,0.25)" stroke-width="0.6"/>
+
+          <!-- Building fill -->
+          <rect x="88" y="50" width="219" height="484" fill="url(#bld-fill)"/>
+
+          <!-- Window patterns (left bay x=88–161, right bay x=234–307) -->
+          <rect x="88" y="50" width="73" height="484" fill="url(#win-bay)" opacity="0.85"/>
+          <rect x="234" y="50" width="73" height="484" fill="url(#win-bay)" opacity="0.85"/>
+
+          <!-- Cross bracing in center bay (x=161–234), lower 3 floors y=354–534 -->
+          <line x1="161" y1="354" x2="234" y2="414" stroke="#f97316" stroke-width="1.3" stroke-opacity="0.7"/>
+          <line x1="234" y1="354" x2="161" y2="414" stroke="#f97316" stroke-width="1.3" stroke-opacity="0.7"/>
+          <line x1="161" y1="414" x2="234" y2="474" stroke="#f97316" stroke-width="1.3" stroke-opacity="0.7"/>
+          <line x1="234" y1="414" x2="161" y2="474" stroke="#f97316" stroke-width="1.3" stroke-opacity="0.7"/>
+          <line x1="161" y1="474" x2="234" y2="534" stroke="#f97316" stroke-width="1.3" stroke-opacity="0.7"/>
+          <line x1="234" y1="474" x2="161" y2="534" stroke="#f97316" stroke-width="1.3" stroke-opacity="0.7"/>
+
+          <!-- Interior column lines -->
+          <line x1="161" y1="50" x2="161" y2="534" stroke="#f59e0b" stroke-width="0.8" stroke-opacity="0.3"/>
+          <line x1="234" y1="50" x2="234" y2="534" stroke="#f59e0b" stroke-width="0.8" stroke-opacity="0.3"/>
+
+          <!-- Floor lines (every 60px) -->
+          <line x1="88" y1="110" x2="307" y2="110" stroke="#f59e0b" stroke-width="0.7" stroke-opacity="0.28"/>
+          <line x1="88" y1="170" x2="307" y2="170" stroke="#f59e0b" stroke-width="0.7" stroke-opacity="0.28"/>
+          <line x1="88" y1="230" x2="307" y2="230" stroke="#f59e0b" stroke-width="0.7" stroke-opacity="0.28"/>
+          <line x1="88" y1="290" x2="307" y2="290" stroke="#f59e0b" stroke-width="0.7" stroke-opacity="0.28"/>
+          <line x1="88" y1="354" x2="307" y2="354" stroke="#f59e0b" stroke-width="0.9" stroke-opacity="0.4"/>
+          <line x1="88" y1="414" x2="307" y2="414" stroke="#f59e0b" stroke-width="0.8" stroke-opacity="0.38"/>
+          <line x1="88" y1="474" x2="307" y2="474" stroke="#f59e0b" stroke-width="0.8" stroke-opacity="0.38"/>
+
+          <!-- Building outline -->
+          <rect x="88" y="50" width="219" height="484"
+                fill="none" stroke="#f59e0b" stroke-width="1.6"
+                stroke-opacity="0.75" filter="url(#glow-sm)"/>
+
+          <!-- Roof setback -->
+          <rect x="118" y="30" width="159" height="22" rx="1"
+                fill="rgba(245,158,11,0.06)" stroke="#f59e0b" stroke-width="1" stroke-opacity="0.5"/>
+
+          <!-- Spire -->
+          <line x1="197" y1="30" x2="197" y2="2" stroke="#f59e0b" stroke-width="1.5" stroke-opacity="0.7" filter="url(#glow-sm)"/>
+          <circle cx="197" cy="2" r="3.5" fill="#f59e0b" opacity="0.95" filter="url(#glow-lg)"/>
+          <line x1="189" y1="12" x2="205" y2="12" stroke="#f59e0b" stroke-width="1" stroke-opacity="0.45"/>
+          <line x1="192" y1="21" x2="202" y2="21" stroke="#f59e0b" stroke-width="0.8" stroke-opacity="0.35"/>
+
+          <!-- Corner nodes -->
+          <circle cx="88" cy="50" r="3.5" fill="#f59e0b" opacity="0.95" filter="url(#glow-lg)"/>
+          <circle cx="307" cy="50" r="3.5" fill="#f59e0b" opacity="0.95" filter="url(#glow-lg)"/>
+          <circle cx="88" cy="534" r="2.5" fill="#f59e0b" opacity="0.45"/>
+          <circle cx="307" cy="534" r="2.5" fill="#f59e0b" opacity="0.45"/>
+          <!-- Bracing-start nodes -->
+          <circle cx="161" cy="354" r="3" fill="#f97316" opacity="0.85" filter="url(#glow-sm)"/>
+          <circle cx="234" cy="354" r="3" fill="#f97316" opacity="0.85" filter="url(#glow-sm)"/>
+
+          <!-- Left measurement -->
+          <line x1="56" y1="50" x2="68" y2="50" stroke="rgba(245,158,11,0.45)" stroke-width="0.8"/>
+          <line x1="56" y1="534" x2="68" y2="534" stroke="rgba(245,158,11,0.45)" stroke-width="0.8"/>
+          <line x1="62" y1="50" x2="62" y2="534" stroke="rgba(245,158,11,0.2)" stroke-width="0.6" stroke-dasharray="3,4"/>
+          <text x="54" y="296" fill="rgba(245,158,11,0.55)" font-size="9" text-anchor="middle"
+                font-family="Inter, monospace" transform="rotate(-90 54 296)">H = 48.0 m</text>
+
+          <!-- Floor labels (right) -->
+          <text x="318" y="114" fill="rgba(255,255,255,0.28)" font-size="8" font-family="Inter, monospace">F8</text>
+          <text x="318" y="174" fill="rgba(255,255,255,0.28)" font-size="8" font-family="Inter, monospace">F7</text>
+          <text x="318" y="234" fill="rgba(255,255,255,0.28)" font-size="8" font-family="Inter, monospace">F6</text>
+          <text x="318" y="294" fill="rgba(255,255,255,0.28)" font-size="8" font-family="Inter, monospace">F5</text>
+          <text x="318" y="358" fill="rgba(255,255,255,0.22)" font-size="8" font-family="Inter, monospace">F4</text>
+          <text x="318" y="418" fill="rgba(255,255,255,0.22)" font-size="8" font-family="Inter, monospace">F3</text>
+          <text x="318" y="478" fill="rgba(255,255,255,0.22)" font-size="8" font-family="Inter, monospace">F2</text>
+          <text x="318" y="538" fill="rgba(255,255,255,0.18)" font-size="8" font-family="Inter, monospace">F1</text>
+
+          <!-- Annotation chips -->
+          <!-- Chip A: foundation -->
+          <g transform="translate(8,500)">
+            <rect width="106" height="26" rx="5"
+                  fill="rgba(245,158,11,0.07)" stroke="rgba(245,158,11,0.28)" stroke-width="0.8"/>
+            <text x="10" y="17" fill="rgba(245,158,11,0.75)" font-size="9" font-family="Inter, monospace">RC 구조 · 지상 8층</text>
+          </g>
+          <line x1="114" y1="513" x2="88" y2="513"
+                stroke="rgba(245,158,11,0.22)" stroke-width="0.7" stroke-dasharray="3,3"/>
+
+          <!-- Chip B: BIM -->
+          <g transform="translate(318,76)">
+            <rect width="90" height="26" rx="5"
+                  fill="rgba(245,158,11,0.07)" stroke="rgba(245,158,11,0.28)" stroke-width="0.8"/>
+            <text x="10" y="17" fill="rgba(245,158,11,0.75)" font-size="9" font-family="Inter, monospace">BIM 설계 적용</text>
+          </g>
+          <line x1="318" y1="89" x2="307" y2="89"
+                stroke="rgba(245,158,11,0.22)" stroke-width="0.7" stroke-dasharray="3,3"/>
+
+          <!-- Chip C: Bracing -->
+          <g transform="translate(8,350)">
+            <rect width="96" height="26" rx="5"
+                  fill="rgba(249,115,22,0.07)" stroke="rgba(249,115,22,0.28)" stroke-width="0.8"/>
+            <text x="10" y="17" fill="rgba(249,115,22,0.75)" font-size="9" font-family="Inter, monospace">X형 가새 배치</text>
+          </g>
+          <line x1="104" y1="363" x2="161" y2="384"
+                stroke="rgba(249,115,22,0.22)" stroke-width="0.7" stroke-dasharray="3,3"/>
+
+          <!-- Animated scan line -->
+          <rect class="svg-scan" x="88" y="50" width="219" height="8" fill="url(#scan-grad)" rx="1"/>
+        </svg>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="hero-scroll-hint fade-in-up" style="animation-delay:1.2s">
+      <span>Scroll</span>
+      <i class="fas fa-chevron-down"></i>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section id="about" class="section-pad">
+    <div class="container">
+      <!-- Section header -->
+      <div class="section-header reveal">
+        <span class="section-eyebrow">About Me</span>
+        <h2 class="section-title">소개</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="about-grid">
+        <!-- Profile visual -->
+        <div class="reveal">
+          <div class="profile-card">
+            <div class="profile-img-wrap">
+              <i class="fas fa-user-tie"></i>
+              <p>프로필 사진</p>
+            </div>
+            <div class="profile-badge">
+              <i class="fas fa-certificate"></i> 건축구조기술사
+            </div>
+          </div>
+        </div>
+
+        <!-- Bio -->
+        <div class="reveal" style="animation-delay:0.12s">
+          <h3 class="bio-name">정지훈</h3>
+          <p class="bio-role">(주)동양구조 대표이사 / 건축구조기술사</p>
+
+          <div class="bio-text">
+            <p>20년 이상의 경험을 바탕으로 대형 건축물의 구조 설계 및 안전 진단을 전문으로 수행하고 있습니다.
+            건축구조기술사 자격을 보유하고 있으며, 한국을 대표하는 구조공학 전문가로서 다양한 랜드마크 프로젝트를 성공적으로 완수하였습니다.</p>
+            <p>BIM(Building Information Modeling) 기술과 최신 구조 해석 소프트웨어를 적극 도입하여
+            설계 품질 향상과 시공 효율을 극대화하는 데 앞장서고 있습니다.</p>
+          </div>
+
+          <ul class="bio-info">
+            <li>
+              <i class="fas fa-map-marker-alt"></i>
+              <span>대한민국 서울</span>
+            </li>
+            <li>
+              <i class="fas fa-envelope"></i>
+              <a href="mailto:fsjh35@gmail.com">fsjh35@gmail.com</a>
+            </li>
+            <li>
+              <i class="fas fa-globe"></i>
+              <a href="https://www.dyce.kr" target="_blank" rel="noopener noreferrer">www.dyce.kr</a>
+            </li>
+            <li>
+              <i class="fas fa-briefcase"></i>
+              <span>(주)동양구조 대표이사</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Core Competency Cards -->
+      <div class="card-grid-4 mt-16">
+        <div class="comp-card reveal">
+          <div class="comp-icon" style="--icon-color: rgba(245,158,11,0.12); --icon-text: #f59e0b;">
+            <i class="fas fa-drafting-compass"></i>
+          </div>
+          <h4>구조 설계</h4>
+          <p>대형 건축물 구조 계획 및 상세 설계</p>
+        </div>
+        <div class="comp-card reveal" style="animation-delay:0.1s">
+          <div class="comp-icon" style="--icon-color: rgba(96,165,250,0.12); --icon-text: #60a5fa;">
+            <i class="fas fa-cube"></i>
+          </div>
+          <h4>BIM 기술</h4>
+          <p>Revit 기반 BIM 모델링 및 협업 설계</p>
+        </div>
+        <div class="comp-card reveal" style="animation-delay:0.2s">
+          <div class="comp-icon" style="--icon-color: rgba(74,222,128,0.12); --icon-text: #4ade80;">
+            <i class="fas fa-shield-alt"></i>
+          </div>
+          <h4>안전 진단</h4>
+          <p>기존 건축물 구조 안전성 평가</p>
+        </div>
+        <div class="comp-card reveal" style="animation-delay:0.3s">
+          <div class="comp-icon" style="--icon-color: rgba(192,132,252,0.12); --icon-text: #c084fc;">
+            <i class="fas fa-tasks"></i>
+          </div>
+          <h4>프로젝트 관리</h4>
+          <p>대형 건설 프로젝트 총괄 관리</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS SECTION ===== -->
+  <section id="skills" class="section-pad section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Expertise</span>
+        <h2 class="section-title">전문 기술</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="skills-grid">
+        <!-- Software -->
+        <div class="reveal">
+          <h3 class="skills-group-title">
+            <i class="fas fa-tools"></i> 구조 설계 소프트웨어
+          </h3>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-label">
+                <span>MIDAS Gen / Civil</span><span class="skill-pct">98%</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-bar" data-width="98"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-label">
+                <span>Revit (BIM)</span><span class="skill-pct">92%</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-bar" data-width="92"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-label">
+                <span>AutoCAD</span><span class="skill-pct">95%</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-bar" data-width="95"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-label">
+                <span>ETABS / SAP2000</span><span class="skill-pct">88%</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-bar" data-width="88"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Professional -->
+        <div class="reveal" style="animation-delay:0.15s">
+          <h3 class="skills-group-title" style="--eyebrow-color:#60a5fa">
+            <i class="fas fa-chart-bar"></i> 전문 역량
+          </h3>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-label">
+                <span>RC/SRC 구조 설계</span><span class="skill-pct">99%</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-bar skill-bar-blue" data-width="99"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-label">
+                <span>내진 설계</span><span class="skill-pct">95%</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-bar skill-bar-blue" data-width="95"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-label">
+                <span>건설 프로젝트 관리</span><span class="skill-pct">90%</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-bar skill-bar-blue" data-width="90"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-label">
+                <span>구조 안전 진단</span><span class="skill-pct">97%</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-bar skill-bar-blue" data-width="97"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tag cloud -->
+      <div class="tag-cloud reveal">
+        <span class="tag tag-accent">건축구조기술사</span>
+        <span class="tag">BIM 전문가</span>
+        <span class="tag">Revit</span>
+        <span class="tag">AutoCAD</span>
+        <span class="tag">MIDAS Gen</span>
+        <span class="tag">ETABS</span>
+        <span class="tag">SAP2000</span>
+        <span class="tag">내진 설계</span>
+        <span class="tag">RC 구조</span>
+        <span class="tag">SRC 구조</span>
+        <span class="tag">철골 구조</span>
+        <span class="tag">안전 진단</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS SECTION ===== -->
+  <section id="projects" class="section-pad">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Portfolio</span>
+        <h2 class="section-title">주요 프로젝트</h2>
+        <div class="section-divider"></div>
+        <p class="section-desc">다양한 규모의 건축 프로젝트에서 구조 설계 및 기술 자문을 수행하였습니다.</p>
+      </div>
+
+      <div class="project-grid">
+
+        <article class="project-card reveal">
+          <div class="project-thumb" style="--thumb-from: rgba(245,158,11,0.18); --thumb-to: rgba(96,165,250,0.08);">
+            <i class="fas fa-building"></i>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="ptag ptag-amber">RC 구조</span>
+              <span class="ptag ptag-blue">BIM</span>
+            </div>
+            <h3>대형 주거복합단지 구조 설계</h3>
+            <p>지상 35층, 연면적 85,000㎡ 규모의 주거복합단지 구조 계획 및 상세 설계 수행. BIM 기반 협업 설계로 설계 오류 최소화.</p>
+            <div class="project-footer">
+              <span><i class="fas fa-calendar-alt"></i> 2023</span>
+              <a href="https://www.dyce.kr" target="_blank" rel="noopener noreferrer">
+                자세히 보기 <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal" style="animation-delay:0.1s">
+          <div class="project-thumb" style="--thumb-from: rgba(96,165,250,0.18); --thumb-to: rgba(192,132,252,0.08);">
+            <i class="fas fa-industry"></i>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="ptag ptag-blue">SRC 구조</span>
+              <span class="ptag ptag-purple">내진 설계</span>
+            </div>
+            <h3>상업용 오피스빌딩 내진 보강</h3>
+            <p>준공 후 20년 경과 오피스빌딩의 구조 안전 진단 및 내진 보강 설계. 최신 내진 설계 기준 적용.</p>
+            <div class="project-footer">
+              <span><i class="fas fa-calendar-alt"></i> 2022</span>
+              <a href="https://www.dyce.kr" target="_blank" rel="noopener noreferrer">
+                자세히 보기 <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal" style="animation-delay:0.2s">
+          <div class="project-thumb" style="--thumb-from: rgba(74,222,128,0.18); --thumb-to: rgba(20,184,166,0.08);">
+            <i class="fas fa-landmark"></i>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="ptag ptag-green">공공시설</span>
+              <span class="ptag ptag-teal">철골 구조</span>
+            </div>
+            <h3>공공 문화시설 구조 자문</h3>
+            <p>지역 공공 문화시설(도서관+공연장) 복합 건축물 구조 계획. 철골 트러스 장스팬 구조로 유연한 공간 확보.</p>
+            <div class="project-footer">
+              <span><i class="fas fa-calendar-alt"></i> 2024</span>
+              <a href="https://www.dyce.kr" target="_blank" rel="noopener noreferrer">
+                자세히 보기 <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal" style="animation-delay:0.05s">
+          <div class="project-thumb" style="--thumb-from: rgba(251,146,60,0.18); --thumb-to: rgba(239,68,68,0.08);">
+            <i class="fas fa-hospital"></i>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="ptag ptag-orange">의료시설</span>
+              <span class="ptag ptag-red">특수 구조</span>
+            </div>
+            <h3>종합병원 증축 구조 설계</h3>
+            <p>기존 병원 건물과 연결되는 증축 구조물 설계. 운영 중 공사를 위한 단계별 시공 계획 수행.</p>
+            <div class="project-footer">
+              <span><i class="fas fa-calendar-alt"></i> 2023</span>
+              <a href="https://www.dyce.kr" target="_blank" rel="noopener noreferrer">
+                자세히 보기 <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal" style="animation-delay:0.15s">
+          <div class="project-thumb" style="--thumb-from: rgba(34,211,238,0.18); --thumb-to: rgba(56,189,248,0.08);">
+            <i class="fas fa-school"></i>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="ptag ptag-cyan">교육시설</span>
+              <span class="ptag ptag-blue">BIM</span>
+            </div>
+            <h3>대학 캠퍼스 신축 구조 설계</h3>
+            <p>대학 내 연구동 및 강의동 복합 시설 구조 설계. Revit BIM으로 전 설계 과정 디지털화.</p>
+            <div class="project-footer">
+              <span><i class="fas fa-calendar-alt"></i> 2024</span>
+              <a href="https://www.dyce.kr" target="_blank" rel="noopener noreferrer">
+                자세히 보기 <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- CTA card -->
+        <article class="project-card project-cta reveal" style="animation-delay:0.25s">
+          <div class="cta-card-inner">
+            <div class="cta-icon">
+              <i class="fas fa-external-link-alt"></i>
+            </div>
+            <h3>더 많은 프로젝트</h3>
+            <p>회사 홈페이지에서 전체 포트폴리오를 확인하세요.</p>
+            <a href="https://www.dyce.kr" target="_blank" rel="noopener noreferrer" class="btn-primary">
+              <i class="fas fa-globe"></i> dyce.kr 방문하기
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STATS STRIP ===== -->
+  <section class="stats-strip">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat reveal">
+          <span class="stat-num" data-count="20">0</span><span class="stat-unit">+</span>
+          <p>년 경력</p>
+        </div>
+        <div class="stat reveal" style="animation-delay:0.1s">
+          <span class="stat-num" data-count="150">0</span><span class="stat-unit">+</span>
+          <p>완료 프로젝트</p>
+        </div>
+        <div class="stat reveal" style="animation-delay:0.2s">
+          <span class="stat-num" data-count="50">0</span><span class="stat-unit">+</span>
+          <p>주요 클라이언트</p>
+        </div>
+        <div class="stat reveal" style="animation-delay:0.3s">
+          <span class="stat-num">#1</span>
+          <p>건축구조 전문성</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section id="contact" class="section-pad section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Contact</span>
+        <h2 class="section-title">연락처</h2>
+        <div class="section-divider"></div>
+        <p class="section-desc">프로젝트 문의, 기술 자문, 협업 제안 등 언제든지 연락 주시기 바랍니다.</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Info -->
+        <div class="reveal">
+          <h3 class="contact-group-title">직접 연락하기</h3>
+          <div class="contact-list">
+            <a href="mailto:fsjh35@gmail.com" class="contact-item">
+              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <p class="contact-label">이메일</p>
+                <p class="contact-value">fsjh35@gmail.com</p>
+              </div>
+            </a>
+            <a href="https://www.dyce.kr" target="_blank" rel="noopener noreferrer" class="contact-item">
+              <div class="contact-icon"><i class="fas fa-globe"></i></div>
+              <div>
+                <p class="contact-label">웹사이트</p>
+                <p class="contact-value">www.dyce.kr</p>
+              </div>
+            </a>
+            <div class="contact-item static">
+              <div class="contact-icon"><i class="fas fa-building"></i></div>
+              <div>
+                <p class="contact-label">회사</p>
+                <p class="contact-value">(주)동양구조</p>
+              </div>
+            </div>
+            <div class="contact-item static">
+              <div class="contact-icon"><i class="fas fa-certificate"></i></div>
+              <div>
+                <p class="contact-label">자격</p>
+                <p class="contact-value">건축구조기술사</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form -->
+        <div class="reveal" style="animation-delay:0.15s">
+          <h3 class="contact-group-title">메시지 보내기</h3>
+          <form id="contact-form" class="contact-form">
+            <div class="form-field">
+              <label for="name">성함 <span>*</span></label>
+              <input type="text" id="name" name="name" required placeholder="홍길동" />
+            </div>
+            <div class="form-field">
+              <label for="email">이메일 <span>*</span></label>
+              <input type="email" id="email" name="email" required placeholder="example@email.com" />
+            </div>
+            <div class="form-field">
+              <label for="subject">제목</label>
+              <input type="text" id="subject" name="subject" placeholder="문의 제목을 입력해주세요" />
+            </div>
+            <div class="form-field">
+              <label for="message">메시지 <span>*</span></label>
+              <textarea id="message" name="message" rows="5" required placeholder="문의 내용을 자유롭게 입력해주세요..."></textarea>
+            </div>
+            <button type="submit" class="btn-primary btn-full">
+              <i class="fas fa-paper-plane"></i> 메시지 전송
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="footer-name">정지훈</span>
+          <span class="footer-sep">|</span>
+          <span class="footer-role">건축구조기술사 · (주)동양구조</span>
+        </div>
+        <p class="footer-copy">&copy; <span id="year"></span> Jeong Ji-hun. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="mailto:fsjh35@gmail.com" aria-label="이메일"><i class="fas fa-envelope"></i></a>
+          <a href="https://www.dyce.kr" target="_blank" rel="noopener noreferrer" aria-label="웹사이트"><i class="fas fa-globe"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
